@@ -3,7 +3,7 @@
   "Name": "Hot Potato Game Manager",
   "Punchline": "Manage a party-based Hot Potato dice game.",
   "Description": "A Dalamud plugin for managing a party-based Hot Potato dice game. Tracks players, rounds, Hot Potato numbers, eliminations, turn order, and party announcements. Open the game manager with /hotpotato.",
-  "RepoUrl": "https://github.com/MarcusBullock22/HotPotatoPlugin",
+  "RepoUrl": "https://github.com/MarcusBullock22/ffxiv-hot-potato",
   "Tags": [
     "game",
     "party",

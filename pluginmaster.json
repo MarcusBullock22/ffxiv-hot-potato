@@ -6,7 +6,7 @@
     "AssemblyVersion": "0.0.0.1",
     "Punchline": "Manage a party-based Hot Potato dice game.",
     "Description": "A Dalamud plugin for managing a party-based Hot Potato dice game. Tracks players, rounds, Hot Potato numbers, eliminations, turn order, and party announcements.",
-    "RepoUrl": "https://github.com/MarcusBullock22/HotPotatoPlugin",
+    "RepoUrl": "https://github.com/MarcusBullock22/ffxiv-hot-potato",
     "ApplicableVersion": "any",
     "Tags": [
       "game",
@@ -17,9 +17,9 @@
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "IconUrl": "https://raw.githubusercontent.com/MarcusBullock22/HotPotatoPlugin/master/HotPotatoPlugin/images/icon.png",
-    "DownloadLinkInstall": "https://github.com/MarcusBullock22/HotPotatoPlugin/releases/download/v0.0.0.1/HotPotatoRelease.zip",
-    "DownloadLinkTesting": "https://github.com/MarcusBullock22/HotPotatoPlugin/releases/download/v0.0.0.1/HotPotatoRelease.zip",
-    "DownloadLinkUpdate": "https://github.com/MarcusBullock22/HotPotatoPlugin/releases/download/v0.0.0.1/HotPotatoRelease.zip"
+    "IconUrl": "https://raw.githubusercontent.com/MarcusBullock22/ffxiv-hot-potato/master/HotPotatoPlugin/images/icon.png",
+    "DownloadLinkInstall": "https://github.com/MarcusBullock22/ffxiv-hot-potato/releases/download/v0.0.0.1/HotPotatoRelease.zip",
+    "DownloadLinkTesting": "https://github.com/MarcusBullock22/ffxiv-hot-potato/releases/download/v0.0.0.1/HotPotatoRelease.zip",
+    "DownloadLinkUpdate": "https://github.com/MarcusBullock22/ffxiv-hot-potato/releases/download/v0.0.0.1/HotPotatoRelease.zip"
   }
 ]
